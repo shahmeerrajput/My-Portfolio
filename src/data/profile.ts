@@ -7,14 +7,14 @@ export const profile = {
   tagline:
     "I build fast, reliable interfaces for enterprise software, currently a core banking platform used by retail and corporate customers.",
   summary:
-    "Senior Frontend Developer with 3.5+ years of professional experience building enterprise-grade web applications. I specialise in Vue.js, Vuex and XState, and I currently lead a frontend sub-team on a large-scale core banking system at TeReSol. I work with micro-frontend architecture, component-based development and responsive UI, and I enjoy mentoring junior developers.",
+    "Senior Frontend Developer with 4.5+ years of professional experience building enterprise-grade web applications. I specialise in Vue.js, Vuex and XState, and I currently lead a frontend sub-team on a large-scale core banking system at TeReSol. I work with micro-frontend architecture, component-based development and responsive UI, and I enjoy mentoring junior developers.",
   email: "shahmeer.bandhani@gmail.com",
   // phone: "+92 311 830 1561", // uncomment to show your phone number on the site
   github: "https://github.com/shahmeerrajput",
   linkedin: "https://www.linkedin.com/in/shahmeer-bandhani",
   photo: "/profile.jpg",
   stats: [
-    { value: "3.5+", label: "Years of experience" },
+    { value: "4.5+", label: "Years of experience" },
     { value: "4–5", label: "Developers led" },
     { value: "1", label: "Core banking platform" },
   ],
@@ -70,7 +70,7 @@ export const projects = [
 export const skills = [
   {
     group: "Proficient",
-    items: ["JavaScript (ES6+)", "Vue.js", "Vuex", "XState", "HTML5", "CSS3", "Responsive Design", "Git (GitHub / GitLab)"],
+    items: ["JavaScript (ES6+)", "Vue.js", "Vuex", "XState", "Next.js", "Tailwind CSS", "HTML5", "CSS3", "Responsive Design", "Git (GitHub / GitLab)"],
   },
   {
     group: "Familiar / Learning",

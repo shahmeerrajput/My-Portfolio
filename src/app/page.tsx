@@ -97,16 +97,17 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="rise relative mx-auto w-full max-w-[300px] [animation-delay:120ms] md:max-w-none">
-              <div className="absolute -inset-3 rotate-3 rounded-3xl bg-accent-soft" />
-              <div className="relative overflow-hidden rounded-3xl border border-line bg-white">
+            <div className="rise relative mx-auto aspect-square w-full max-w-[280px] [animation-delay:120ms] md:max-w-[340px]">
+              <div className="absolute -inset-3 rounded-full border border-dashed border-accent/60" />
+              <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-full bg-accent-soft" />
+              <div className="relative h-full w-full overflow-hidden rounded-full border-4 border-surface shadow-xl">
                 <Image
                   src={profile.photo}
                   alt={`Portrait of ${profile.name}`}
-                  width={518}
-                  height={482}
+                  fill
+                  sizes="(min-width: 768px) 340px, 280px"
                   priority
-                  className="h-auto w-full"
+                  className="object-cover"
                 />
               </div>
             </div>
