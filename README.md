@@ -6,6 +6,8 @@ Personal portfolio built with Next.js, TypeScript and Tailwind CSS.
 
 All text lives in `src/data/profile.ts`. Replace `public/profile.jpg` to change the photo.
 
+The downloadable CV (`public/Shah-Meer-CV.pdf`) is generated from the same file. After editing, run `npm run cv` (needs Playwright: `npm i -D playwright && npx playwright install chromium`).
+
 ## Run locally
 
 ```bash

@@ -9,10 +9,11 @@ export const profile = {
   summary:
     "Senior Frontend Developer with 4.5+ years of professional experience building enterprise-grade web applications. I specialise in Vue.js, Vuex and XState, and I currently lead a frontend sub-team on a large-scale core banking system at TeReSol. I work with micro-frontend architecture, component-based development and responsive UI, and I enjoy mentoring junior developers.",
   email: "shahmeer.bandhani@gmail.com",
-  // phone: "+92 311 830 1561", // uncomment to show your phone number on the site
+  phone: "+92 311 830 1561", // shown only in the downloadable CV, not on the website
   github: "https://github.com/shahmeerrajput",
   linkedin: "https://www.linkedin.com/in/shahmeer-bandhani",
   photo: "/profile.jpg",
+  cv: "/Shah-Meer-CV.pdf", // regenerate with `npm run cv` after editing this file
   stats: [
     { value: "4.5+", label: "Years of experience" },
     { value: "4–5", label: "Developers led" },

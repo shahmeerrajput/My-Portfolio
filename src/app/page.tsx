@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Nav from "@/components/Nav";
-import { ArrowIcon, GitHubIcon, LinkedInIcon, MailIcon, PinIcon } from "@/components/Icons";
+import { ArrowIcon, DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon, PinIcon } from "@/components/Icons";
 import { certifications, education, experience, profile, projects, skills } from "@/data/profile";
 
 function Section({
@@ -43,7 +43,7 @@ export default function Home() {
 
   return (
     <>
-      <Nav name={profile.name} />
+      <Nav name={profile.name} cv={profile.cv} />
 
       <main id="top">
         {/* Hero */}
@@ -75,10 +75,11 @@ export default function Home() {
                   Get in touch <ArrowIcon className="h-4 w-4" />
                 </a>
                 <a
-                  href="#projects"
-                  className="inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-5 py-3 text-sm font-semibold transition-colors hover:border-accent"
+                  href={profile.cv}
+                  download
+                  className="inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-5 py-3 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
                 >
-                  See my work
+                  <DownloadIcon className="h-4 w-4" /> Download CV
                 </a>
                 <div className="ml-1 flex items-center gap-1">
                   {socials.slice(0, 2).map(({ href, label, Icon }) => (
@@ -240,6 +241,15 @@ export default function Home() {
             >
               <MailIcon className="h-5 w-5 shrink-0" /> {profile.email}
             </a>
+            <div>
+              <a
+                href={profile.cv}
+                download
+                className="mt-4 inline-flex items-center gap-2 rounded-lg border border-line px-5 py-3 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
+              >
+                <DownloadIcon className="h-4 w-4" /> Download my CV (PDF)
+              </a>
+            </div>
             <div className="mt-8 flex justify-center gap-2">
               {socials.map(({ href, label, Icon }) => (
                 <a

@@ -10,7 +10,7 @@ const links = [
   { href: "#contact", label: "Contact" },
 ];
 
-export default function Nav({ name }: { name: string }) {
+export default function Nav({ name, cv }: { name: string; cv: string }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [dark, setDark] = useState(false);
@@ -58,6 +58,14 @@ export default function Nav({ name }: { name: string }) {
             ))}
           </ul>
 
+          <a
+            href={cv}
+            download
+            className="ml-1 hidden rounded-md border border-line px-3 py-1.5 text-sm font-semibold text-fg transition-colors hover:border-accent hover:text-accent sm:inline-block"
+          >
+            Resume
+          </a>
+
           <button
             onClick={toggleTheme}
             aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
@@ -101,6 +109,11 @@ export default function Nav({ name }: { name: string }) {
               </a>
             </li>
           ))}
+          <li>
+            <a href={cv} download className="block rounded-md px-2 py-3 text-base font-semibold text-accent">
+              Download CV
+            </a>
+          </li>
         </ul>
       )}
     </header>
